@@ -35,9 +35,21 @@ Each team will receive a packet of information. Keep all materials! You must ret
 
 <img src="/media/competitor_packet_01_overview.jpg" alt="Logo" width="500">
 
+#### Deal the Dope
 
+After the competitor packets are handed out, the event organizer will "deal the dope" and tell you what to fill in on your dope sheet. 
+> Dope is a railroad slang term for information, data, or instructions for operation.
+
+#### Practice Stage
+
+At the end of the briefing, the organizer will go through detailed instructions on how to complete a stage. Details of how to complete a stage are found here:
+
+[Detailed Stage Instructions](stage_instructions.md)
 
 ### Transit
+
+During the briefin
+
 After you have calculated your check in window, your team will travel to the operating location. Use a mapping program of your choice. Obey all traffic laws and do not drive distracted.
 
 ### Check-in

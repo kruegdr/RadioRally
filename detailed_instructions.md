@@ -27,30 +27,13 @@ Review all your gear and make sure it is packable and portable. Do you have enou
 ### Briefing
 Arrive early at the HQ. The briefing will start on time. During the briefing the event organizer will go over the event format, safety, schedule, guide teams through a practice run on the time card, and answer questions. Approximately ten minutes before the designated start time, the organizer will assign first-locations to teams. At this time, the team plans their route to the location and calculates their arrival time and check in window.
 
-#### Packet contents
+#### Competitor Packet
 
-<img src="/media/instructions_01.png" alt="Logo" width="800">
+Each team will receive a packet of information. Keep all materials! You must return your packets to the organizer at the end of the event.
 
-Look up transit time from the table
+<img src="/media/competitor_packet_01_overview.jpg" alt="Logo" width="500">
 
-<img src="/media/instructions_02.png" alt="Logo" width="800">
-
-Add the bogey time. The bogey time is set by the organizer to adjust for weather or other factors affecting travel times.
-
-<img src="/media/instructions_03.png" alt="Logo" width="800">
-
-Calculate the start of the set-up window
-
-<img src="/media/instructions_04.png" alt="Logo" width="800">
-
-Calculate the start of the check in window
-
-<img src="/media/instructions_05.png" alt="Logo" width="800">
-
-Calculate the end of the check in window
-
-<img src="/media/instructions_06.png" alt="Logo" width="800">
-<img src="/media/instructions_07.png" alt="Logo" width="800">
+[Event organizer details](competitor_packet.md)
 
 ### Transit
 After you have calculated your check in window, your team will travel to the operating location. Use a mapping program of your choice. Obey all traffic laws and do not drive distracted.

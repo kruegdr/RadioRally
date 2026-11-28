@@ -33,12 +33,14 @@ Each team will receive a packet of information. Keep all materials! You must ret
 
 [Competitor packet contents](competitor_packet.md)
 
-<img src="/media/competitor_packet_01_overview.jpg" alt="Logo" width="500">
+<img src="/media/competitor_packet_01_overview.jpg" alt="Overview image of documents needed for competition" width="500">
 
 #### Deal the Dope
 
 After the competitor packets are handed out, the event organizer will "deal the dope" and tell you what to fill in on your dope sheet. 
 > Dope is a railroad slang term for information, data, or instructions for operation.
+
+<img src="/media/example_stage_02a_dope_card.jpg" alt="Overview image of the Dope Card" width="500">
 
 #### Practice Stage
 

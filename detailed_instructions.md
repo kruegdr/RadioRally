@@ -37,7 +37,7 @@ Each team will receive a packet of information. Keep all materials! You must ret
 
 #### Deal the Dope
 
-After the competitor packets are handed out, the event organizer will "deal the dope" and tell you what to fill in on your dope sheet. 
+After the competitor packets are handed out, the event organizer will "deal the dope" and tell you what to fill in on your dope sheet. The dope sheet also has details on all three channels and modes used during the event. 
 > Dope is a railroad slang term for information, data, or instructions for operation.
 
 <img src="/media/example_stage_02a_dope_card.jpg" alt="Overview image of the Dope Card" width="500">

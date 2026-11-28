@@ -29,11 +29,13 @@ Arrive early at the HQ. The briefing will start on time. During the briefing the
 
 #### Competitor Packet
 
-Each team will receive a packet of information. Keep all materials! You must return your packets to the organizer at the end of the event.
+Each team will receive a packet of information. Keep all materials! You must return your packets to the organizer at the end of the event. Be sure to review all contents. See the link below for a detailed review of packet contents.
+
+[Competitor packet contents](competitor_packet.md)
 
 <img src="/media/competitor_packet_01_overview.jpg" alt="Logo" width="500">
 
-[Event organizer details](competitor_packet.md)
+
 
 ### Transit
 After you have calculated your check in window, your team will travel to the operating location. Use a mapping program of your choice. Obey all traffic laws and do not drive distracted.

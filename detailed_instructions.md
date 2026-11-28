@@ -44,88 +44,41 @@ After the competitor packets are handed out, the event organizer will "deal the 
 
 #### Practice Stage
 
-At the end of the briefing, the organizer will go through detailed instructions on how to complete a stage. Details of how to complete a stage are found here:
+At the end of the briefing, the organizer will go through specific instructions on how to complete a stage. Details of how to complete a stage are found here:
 
 [Detailed Stage Instructions](stage_instructions.md)
 
+### Prepare for the first stage
+
+When the briefing concludes, the organizer will confirm the official start time and teams will be given time to fill out their actual time card for the first stage using information provided on the dope card and their competitor packet.
+
 ### Transit
 
-During the briefin
+Teams depart the HQ at the time announced by the organizer and drive to their first location. The transit is not a race, and the transit time in the lookup tables is based on a speed slightly slower than the speed limit. Teams may arrive early at their location if desired, to provide more time to survey the area.
 
-After you have calculated your check in window, your team will travel to the operating location. Use a mapping program of your choice. Obey all traffic laws and do not drive distracted.
+**Obey all traffic laws and do not drive distracted!**
 
 ### Check-in
-Choose a channel where you will call net control and complete your check-in within your time window. There is not a rigid format, but this script will help:
+Choose a channel where you will call net control and complete your check-in within your time window. There is not a rigid format, but following the script will help. 
 
-**Team:** “Radio Rally Net Control this is KI4RXJ calling for Team QRM.”
-
-**Net Control:** “Net Control Answering, go ahead Team QRM.”
-
-**Team:** “Team QRM checking in for Stage 1 at location 3.”
-
-**Net Control:** “Roger, Team QRM, please authenticate three-eight.”
-
-<img src="/media/instructions_08.png" alt="Logo" width="800">
-
-Now look down on row 3, and over to column 8. Respond with the indicated letter.
-
-<img src="/media/instructions_09.png" alt="Logo" width="800">
-<img src="/media/instructions_10.png" alt="Logo" width="800">
-
-**Team:** “Net control, Team QRM authenticates Whiskey.”
-
-**Net Control:** “Team QRM good authentication at 09:14, Net Control GML, your task is Bravo.”
-
-**Team:** “Good authentication at 09:14, Net control GML, our task is Bravo.”
-
-**Net Control:** “All correct, net control out.”
-
-**Team:** “All correct, Team QRM out.”
-
-<img src="/media/instructions_11.png" alt="Logo" width="800">
-
-Copy the OK time into the box between the check-in section and the task section.
+[Radio Rally Script](Comm_Script.md)
 
 ### Task
-Among your task envelopes, locate the envelopes for your current location and the task indicated by net control. Only open the correct envelope. Teams must turn unused and unopened envelopes back in to net control or will be penalized.
+Upon successful check-in, net control will assign a task. Teams locate and open the specific task envelope for the location. Only open the correct envelope! Teams must turn unused and unopened envelopes back in to net control or will be penalized. Inside the envelope is a piece of paper with a task and a time allotted to complete the task and respond to net control. See the script link for an example of how to interact with net control for a task response.
 
-<img src="/media/instructions_12.png" alt="Logo" width="800">
-
-Remove the paper inside and record the task duration and determine your response window. Search the local area for the answer and reply to net control within that window. Use the following script as a guide to communicate with net control.
-
-**Team:** “Radio Rally Net Control this is KI4RXJ calling for Team QRM.”
-
-**Net Control:** “Net Control Answering, go ahead Team QRM.”
-
-**Team:** “Team QRM responding for Stage 1 Location 3 Task Bravo”
-
-**Net Control:** “Roger, Team QRM, ready to copy Task Bravo.”
-
-**Team:** “Net control, Task Bravo response is New Franklin, MO.”
-
-**Net Control:** “Net control acknowledges Bravo response New Franklin, MO as correct from Team QRM at 09:31, net control GML. Your next location is 40, Four-Zero.”
-
-**Team:** “Response is correct at 09:31, net control GML. Next location is 40, Four-Zero.”
-
-**Net Control:** “All correct, net control out.”
-
-**Team:** “All correct, Team QRM out.”
-
-<img src="/media/instructions_13.png" alt="Logo" width="800">
+[Radio Rally Script](Comm_Script.md)
 
 ### Pack Up
 
-With the OK time from net control and the pack up time in your packet, calculate the end time of the stage. The end time of the stage can then be copied to the beginning time on the next stage sheet.
+Upon completion of the task, teams are allotted a pack-up time. The pack-up time is used to calculate the end of the stage, and thus the beginning of the new stage. The end time of the stage can then be copied to the beginning time on the next stage sheet.
 
-<img src="/media/instructions_14.png" alt="Logo" width="800">
-
-Now you can pack up your station and clean up any trash or other materials. Be sure to leave the area better than you found it!
+Pack up your station and clean up any trash or other materials. Be sure to leave the area better than you found it!
 
 ## Debriefing
 After the last stage is completed, teams will drive to the event headquarters. The organizer will design each team's schedule so all teams arrive at the headquarters for debriefing within approximately five to ten minutes of each other.
 
 Upon arrival, turn your materials in to the organizer. The organizer will ask you to fill out a brief survey to help make the next event better. When all teams have arrived, the debriefing will start. Each team will have a designee share what they learned, what went well, and what could be improved. 
 
-After all teams have shared their thoughts, the organizer will recognize the team who scored the most points.
+After all teams have shared their thoughts, the organizer will recognize the team who scored the most points and the event will conclude.
 
 Radio Rally © 2026 by KI4RXJ Darrell Krueger is licensed under CC BY-NC-SA 4.0 

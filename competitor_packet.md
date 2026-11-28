@@ -3,6 +3,9 @@
 # Competitor Packet
 Here's what to expect in a competitor's information packet.
 
+<img src="/media/competitor_packet_01_overview.jpg" alt="Logo" width="500">
+
+
 ## Script
 The script is a cheat sheet to use when communicating with net control. You do not have to recite this script perfectly to get your responses into net control.
 

@@ -260,6 +260,10 @@ Create a website with all pertinent information. We suggest using the form, "htt
 
 Create a short and impactful email to easily send and forward. Create a JPG or PNG graphic of an event flyer for distribution on various channels. When posting on social media, images get more eyes. Be sure to use the Radio Rally logo in your visual communications.
 
+*Official Font:* Futura
+
+Be sure to use the Futura font for all flyers or printed materials. The Futura font was chosen for its lack of serif, clear and clean lines, and proven success as a preferred font for NASA and other documentation and labeling in technical and industrial communications. https://fontsinuse.com/uses/56966/nasa-apollo-11-mission
+
 #### Announce Intent
 
 Announce your interest and intent to your local club through a verbal announcement at a monthly club meeting. Ask the membership if they have interest and are willing to support or participate in such an event. Don't forget to solicit help for net control! At least two net control operators are required. Three or four are preferred.

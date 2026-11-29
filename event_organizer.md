@@ -340,43 +340,45 @@ If you set up a mobile HQ be sure you have plenty of solar, battery, or generato
 Schedule your briefing to begin no less than 30 minutes before the official start time.
 
 ### Welcome
-* Greet your teams
-* Lead with enthusiasm - expect a fun time
-* Do introductions
-* Recognize any newly licensed hams or recent upgrade licenses.
-* Thank everyone for spending their time to participate
+* Organizer greets teams
+* Thank you for spending your time here. Build enthusiasm. Expect a fun time.
+* Introductions
+* Organizer to recognize newly licensed hams and recent upgrade licenses.
 * Remind everyone of the basic event description
+* Thank you #2
 
 ### Safety
+Remind competitors we want to all go home in the same way we showed up. Safety is important.
+
 #### Be approachable
-Look out for one another and be approachable if your teammate thinks you might be doing something unsafe.
+Look out for one another and be approachable if a teammate thinks there might be an unsafe situation.
 
 #### Weather
-Share the weather forecast and its potential impact on the event.
+Organizer shares the weather forecast and its potential impact on the event.
 
 #### Walking / Path of Travel
-Put your eyes where you're going to put your feet. Don't get out of your vehicle without checking your surroundings.
+Put your eyes where you're going to put your feet. Don't get out of your vehicle without first checking your surroundings.
 
 #### Ascending / Descending
-Use extra caution if you're going up or down a steep slope or stepping up or down from your truck tailgate.
+Use extra caution when going up or down a steep slope or stepping up or down from your truck tailgate.
 
 #### Line of Fire / Release of Energy
 Use caution when opening and closing doors and handling electrical connections.
 
 #### Driving Safety
-Drive defensively, use your mirrors, obey the speed limit, you will have plenty of time to arrive and complete your task. Don't drive distracted.
+Do not drive distracted. Drive defensively, use your mirrors, obey the speed limit, there will be plenty of time to arrive and complete your task. 
 
 #### RF Safety
-Locate antennas a sufficient distance from people. Be sure you have good grounding and bonding. Use the minimum power necessary to make contact. Do not handle coax or disconnect coax connectors while transmitting.
+Locate antennas a safe distance from people based on power output. Use the minimum power necessary to make contact. Do not handle coax or disconnect coax connectors while transmitting.
 
-### Packet Orientation
+### Competitor Packet Orientation
 
-Hand out the team packets and review the contents. Every team must return their packet at the end of the event!
+Hand out the team packets and review the contents. Remind every team must return their packet at the end of the event!
 
 #### Script
-Here is the script to use when communicating with net control. You do not have to recite this script perfectly to get your responses into net control.
+The script is to help keep a good flow on the air. You do not have to recite this script perfectly to get your responses into net control.
 
-#### Channel and Mode Table
+#### Dope Sheet
 This is a table with the frequencies and modes used during the event. The primary channel is the most difficult, but gets you the most points. The alternate channel is a little easier, but gets less points, and the contingent channel is the easiest but gets the least points.
 
 #### Task Envelopes

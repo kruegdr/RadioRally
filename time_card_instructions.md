@@ -2,3 +2,80 @@
 
 # Time Card Instructions
 
+<img src="media/example_stage_01.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02a_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02b_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02c_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02d_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02e_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02f_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02g_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02h_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_02i_dope_card.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_03_timecard.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_03a_timecard.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_03b_timecard.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_03c_timecard.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_03d_timecard.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_03e_timecard.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04a_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04b_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04c_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04d_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04e_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04f_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04g_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04h_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04i_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_04j_checkin.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05a_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05b_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05c_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05d_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05e_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05f_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05g_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05h_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05i_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05j_task.jpg" alt="Logo" width="500">
+
+<img src="media/example_stage_05k_task.jpg" alt="Logo" width="500">

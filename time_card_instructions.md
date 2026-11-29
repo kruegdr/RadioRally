@@ -75,10 +75,14 @@ Use the location table to look up the drive time between HQ and the first locati
 ## 16. Calculate the start of the check-in window
 <img src="media/example_stage_04c_checkin.jpg" alt="Logo" width="500">
 
+## 17. Take notes on stage setup
+
 <img src="media/example_stage_04d_checkin.jpg" alt="Logo" width="500">
 
+## 18. 
 <img src="media/example_stage_04e_checkin.jpg" alt="Logo" width="500">
 
+## 19. 
 <img src="media/example_stage_04f_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04g_checkin.jpg" alt="Logo" width="500">

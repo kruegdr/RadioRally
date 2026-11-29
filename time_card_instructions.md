@@ -106,7 +106,9 @@ Transfer the check-in OK time to the beginning time of the task.
 
 <img src="media/example_stage_05_task.jpg" alt="Logo" width="500">
 
-## 25. 
+## 25. Locate the task envelope
+For your given location, locate the appropriate task envelope corresponding to the information given by net control.
+
 <img src="media/example_stage_05a_task.jpg" alt="Logo" width="500">
 
 ## 26. 

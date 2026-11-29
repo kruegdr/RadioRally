@@ -7,6 +7,7 @@
 <img src="media/example_stage_01.jpg" alt="Logo" width="500">
 
 ## 2. Record bogey time
+
 The bogey time will be announced at the briefing.
 
 <img src="media/example_stage_02a_dope_card.jpg" alt="Logo" width="500">

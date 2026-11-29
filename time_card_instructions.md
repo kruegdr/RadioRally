@@ -61,7 +61,11 @@ Record the start time, HQ, and the first location as assigned by the organizer a
 <img src="media/example_stage_03e_timecard.jpg" alt="Logo" width="500">
 
 ## 13. Get location table - look up first location
+Use the location table to look up the drive time between HQ and the first location.
+
 <img src="media/example_stage_04_checkin.jpg" alt="Logo" width="500">
+
+## 14. Copy the drive time to the time sheet.
 
 <img src="media/example_stage_04a_checkin.jpg" alt="Logo" width="500">
 

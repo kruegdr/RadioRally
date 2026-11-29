@@ -1,33 +1,31 @@
 <img src="/media/Logo_RadioRally_Positive.png" alt="Logo" width="500">
 
-# Stage Instructions
+# Preparation
 
-## Preparation
-
-**1. Assemble your crew**
+## **1. Assemble your crew**
 
 Form a team consisting of two to four people. A team must have at least one member who is currently licensed by the FCC.
 
-**2. Register**
+## **2. Register**
 
 Register for the event using the link designated by the organizer.
 
-**3. Check for updates**
+## **3. Check for updates**
 
 Stay in communication with the event organizer through the event-specific email list or webpage.
 
-**4. Get your gear**
+## **4. Get your gear**
 
 Review the event channels and modes as they relate to the operating locations. What do you need to make sure your signal can make it to the HQ location? Do you need a mast? Do you need a high gain antenna? Do you need a directional antenna? Do you need a higher power radio or amplifier? Prepare your gear well. Be a good example!
 
 Review all your gear and make sure it is packable and portable. Do you have enough spares in-case something happens?
 
-## Day-of-Event
+# Day-of-Event
 
-### Briefing
+## Briefing
 Arrive early at the HQ. The briefing will start on time. During the briefing the event organizer will go over the event format, safety, schedule, guide teams through a practice run on the time card, and answer questions. Approximately ten minutes before the designated start time, the organizer will assign first-locations to teams. At this time, the team plans their route to the location and calculates their arrival time and check in window.
 
-#### Competitor Packet
+### Competitor Packet
 
 Each team will receive a packet of information. Keep all materials! You must return your packets to the organizer at the end of the event. Be sure to review all contents. See the link below for a detailed review of packet contents.
 
@@ -35,46 +33,46 @@ Each team will receive a packet of information. Keep all materials! You must ret
 
 <img src="/media/competitor_packet_01_overview.jpg" alt="Overview image of documents needed for competition" width="500">
 
-#### Deal the Dope
+### Deal the Dope
 
 After the competitor packets are handed out, the event organizer will "deal the dope" and tell you what to fill in on your dope sheet. The dope sheet also has details on all three channels and modes used during the event. 
 > Dope is a railroad slang term for information, data, or instructions for operation.
 
 <img src="/media/example_stage_02a_dope_card.jpg" alt="Overview image of the Dope Card" width="500">
 
-#### Practice Stage
+### Practice Stage
 
 At the end of the briefing, the organizer will go through specific instructions on how to complete a stage. Details of how to complete a stage are found here:
 
 [Detailed Stage Instructions](stage_instructions.md)
 
-### Prepare for the first stage
+## Prepare for the first stage
 
 When the briefing concludes, the organizer will confirm the official start time and teams will be given time to fill out their actual time card for the first stage using information provided on the dope card and their competitor packet.
 
-### Transit
+## Transit
 
 Teams depart the HQ at the time announced by the organizer and drive to their first location. The transit is not a race, and the transit time in the lookup tables is based on a speed slightly slower than the speed limit. Teams may arrive early at their location if desired, to provide more time to survey the area.
 
 **Obey all traffic laws and do not drive distracted!**
 
-### Check-in
+## Check-in
 Choose a channel where you will call net control and complete your check-in within your time window. There is not a rigid format, but following the script will help. 
 
 [Radio Rally Script](Comm_Script.md)
 
-### Task
+## Task
 Upon successful check-in, net control will assign a task. Teams locate and open the specific task envelope for the location. Only open the correct envelope! Teams must turn unused and unopened envelopes back in to net control or will be penalized. Inside the envelope is a piece of paper with a task and a time allotted to complete the task and respond to net control. See the script link for an example of how to interact with net control for a task response.
 
 [Radio Rally Script](Comm_Script.md)
 
-### Pack Up
+## Pack Up
 
 Upon completion of the task, teams are allotted a pack-up time. The pack-up time is used to calculate the end of the stage, and thus the beginning of the new stage. The end time of the stage can then be copied to the beginning time on the next stage sheet.
 
 Pack up your station and clean up any trash or other materials. Be sure to leave the area better than you found it!
 
-## Debriefing
+# Debriefing
 After the last stage is completed, teams will drive to the event headquarters. The organizer will design each team's schedule so all teams arrive at the headquarters for debriefing within approximately fifteen minutes of each other.
 
 Upon arrival, turn your materials in to the organizer. The organizer will ask you to fill out a brief survey to help make the next event better. When all teams have arrived, the debriefing will start. Each team will have a designee share what they learned, what went well, and what could be improved. 

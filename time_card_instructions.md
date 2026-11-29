@@ -125,10 +125,10 @@ Open the task envelope and make note of the time.
 ## 30. Record the task response channel
 <img src="media/example_stage_05e_task.jpg" alt="Logo" width="500">
 
-## 31. Complete the task, record the answer
+## 31. Task response - Record the answer, respond to net control
 <img src="media/example_stage_05f_task.jpg" alt="Logo" width="500">
 
-## 32. 
+## 32. Task Response - record time and initials
 <img src="media/example_stage_05g_task.jpg" alt="Logo" width="500">
 
 ## 33. 

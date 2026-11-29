@@ -8,19 +8,22 @@
 
 ## 2. Record bogey time
 
-The bogey time will be announced at the briefing.
+The bogey time will be confirmed at the briefing.
 
 <img src="media/example_stage_02a_dope_card.jpg" alt="Logo" width="500">
 
 ## 3. Record setup time
-The setup time will be announced at the briefing.
+The setup time will be confirmed at the briefing.
 
 <img src="media/example_stage_02b_dope_card.jpg" alt="Logo" width="500">
 
 ## 4. Record check-in time
-The check in time will be announced at tht briefing.
+The check in time will be confirmed at the briefing.
 
 <img src="media/example_stage_02c_dope_card.jpg" alt="Logo" width="500">
+
+## 5. Record pack up time
+The pack up time will be confirmed at the briefing.
 
 <img src="media/example_stage_02d_dope_card.jpg" alt="Logo" width="500">
 

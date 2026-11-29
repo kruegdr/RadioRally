@@ -44,6 +44,9 @@ Flip the dope sheet over and fold the long side in against the first fold.
 
 <img src="media/example_stage_02h_dope_card.jpg" alt="Logo" width="500">
 
+## 9. Store the dope sheet
+Store the dope sheet within the front cover.
+
 <img src="media/example_stage_02i_dope_card.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_03_timecard.jpg" alt="Logo" width="500">

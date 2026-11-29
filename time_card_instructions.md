@@ -51,8 +51,7 @@ Store the dope sheet within the front cover.
 
 <img src="media/example_stage_03_timecard.jpg" alt="Logo" width="500">
 
-<img src="media/example_stage_03a_timecard.jpg" alt="Logo" width="500">
-
+## 10. Deez nuts
 <img src="media/example_stage_03b_timecard.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_03c_timecard.jpg" alt="Logo" width="500">

@@ -35,7 +35,7 @@ Pack up is the time allotted to break down and pack up your station before trans
 ### First Location
 In your packet of task envelopes, you can see your three locations, but you won't know your first location until the briefing is completed. When the organizer assigns your first location, write it down on your dope card.
 
-#### Authentication Table
+## Authentication Table
 Each team will have one authentication table. This is unique to your team. Do not lose this. Net control will have a copy as well.
 
 <img src="/media/competitor_packet_04_auth_table.jpg" alt="Logo" width="500">

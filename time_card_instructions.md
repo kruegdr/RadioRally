@@ -96,7 +96,8 @@ Upon successful authentication, net control will respond with an OK time and the
 
 <img src="media/example_stage_04i_checkin.jpg" alt="Logo" width="500">
 
-## 23. 
+## 23. Record the assigned task
+Net control will respond with the designated task. Record the task on the time card.
 
 <img src="media/example_stage_04j_checkin.jpg" alt="Logo" width="500">
 

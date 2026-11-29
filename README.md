@@ -5,7 +5,7 @@ Radio Rally is a field operating event for a local or regional area designed to 
 
 Radio Rally © 2026 by KI4RXJ Darrell Krueger is licensed under CC BY-NC-SA 4.0 
 
-11/27/2026 Note : Lots up updates and changes to organizer information, so please be patient as I iron some of them out.
+11/28/2026 Note : General content is up-to-date. Spreadsheet not yet complete.
 
 Keep scrolling to read the brief description of the event. If you need to jump to more detail, here's the quick links: 
 

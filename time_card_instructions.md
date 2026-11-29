@@ -72,6 +72,7 @@ Use the location table to look up the drive time between HQ and the first locati
 ## 15. Calculate the arrival time
 <img src="media/example_stage_04b_checkin.jpg" alt="Logo" width="500">
 
+## 16. Calculate the start of the check-in window
 <img src="media/example_stage_04c_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04d_checkin.jpg" alt="Logo" width="500">

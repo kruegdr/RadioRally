@@ -25,7 +25,7 @@ Team: “All correct, Team <ins>(*your team number*)</ins> out.”
 
 * NOTE FOR NET CONTROL: Use your initials or the last letters in your callsign after the number in your callsign.
 
-##Task Response
+## Task Response
 Team: “Radio Rally net control this is <ins>your callsign</ins> calling for Team <ins>your team number</ins>.”
 
 Net control: “Net control answering, go ahead team <ins>calling team number</ins>.”

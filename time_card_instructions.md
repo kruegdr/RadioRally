@@ -32,6 +32,8 @@ The first operating location will be issued at the briefing.
 
 <img src="media/example_stage_02e_dope_card.jpg" alt="Logo" width="500">
 
+## 7. Prep the dope sheet - first fold
+
 <img src="media/example_stage_02f_dope_card.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_02g_dope_card.jpg" alt="Logo" width="500">

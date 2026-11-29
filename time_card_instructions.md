@@ -17,6 +17,9 @@ The setup time will be announced at the briefing.
 
 <img src="media/example_stage_02b_dope_card.jpg" alt="Logo" width="500">
 
+## 4. Record check-in time
+The check in time will be announced at tht briefing.
+
 <img src="media/example_stage_02c_dope_card.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_02d_dope_card.jpg" alt="Logo" width="500">

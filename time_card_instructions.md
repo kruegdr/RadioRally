@@ -111,7 +111,9 @@ For your given location, locate the appropriate task envelope corresponding to t
 
 <img src="media/example_stage_05a_task.jpg" alt="Logo" width="500">
 
-## 26. 
+## 26. Open the task envelope
+Open the task envelope and make note of the time.
+
 <img src="media/example_stage_05b_task.jpg" alt="Logo" width="500">
 
 ## 28. 

@@ -54,12 +54,16 @@ The organizer will announce the official start time approximately 15 minutes ahe
 
 <img src="media/example_stage_03b_timecard.jpg" alt="Logo" width="500">
 
+## 11. Line up dope card - copy bogey time
 <img src="media/example_stage_03c_timecard.jpg" alt="Logo" width="500">
 
+## 12. Line up dope card - copy setup time
 <img src="media/example_stage_03d_timecard.jpg" alt="Logo" width="500">
 
+## 13. Line up dope card - copy pack up time 
 <img src="media/example_stage_03e_timecard.jpg" alt="Logo" width="500">
 
+## 14. Line up dope card
 <img src="media/example_stage_04_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04a_checkin.jpg" alt="Logo" width="500">

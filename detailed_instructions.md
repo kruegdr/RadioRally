@@ -44,7 +44,7 @@ After the competitor packets are handed out, the event organizer will "deal the 
 
 At the end of the briefing, the organizer will go through specific instructions on how to complete a stage. Details of how to complete a stage are found here:
 
-[Detailed Stage Instructions](stage_instructions.md)
+[Detailed Stage Instructions](time_card_instructions.md)
 
 ## Prepare for the first stage
 

@@ -116,7 +116,7 @@ Open the task envelope and make note of the time.
 
 <img src="media/example_stage_05b_task.jpg" alt="Logo" width="500">
 
-## 28. 
+## 28. Copy the task duration to the time card
 <img src="media/example_stage_05c_task.jpg" alt="Logo" width="500">
 
 ## 29. 

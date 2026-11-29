@@ -11,7 +11,8 @@ The bogey time will be announced at the briefing.
 
 <img src="media/example_stage_02a_dope_card.jpg" alt="Logo" width="500">
 
-
+## 3. Record setup time
+The setup time will be announced at the briefing.
 <img src="media/example_stage_02b_dope_card.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_02c_dope_card.jpg" alt="Logo" width="500">

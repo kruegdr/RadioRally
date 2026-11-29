@@ -82,7 +82,7 @@ Use the location table to look up the drive time between HQ and the first locati
 ## 18. Choose check-in channel
 <img src="media/example_stage_04e_checkin.jpg" alt="Logo" width="500">
 
-## 19. 
+## 19. Authentication - record challenge
 <img src="media/example_stage_04f_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04g_checkin.jpg" alt="Logo" width="500">

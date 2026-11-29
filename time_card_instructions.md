@@ -85,10 +85,13 @@ Use the location table to look up the drive time between HQ and the first locati
 ## 19. Authentication - record challenge
 <img src="media/example_stage_04f_checkin.jpg" alt="Logo" width="500">
 
+## 20. Authentication - look up response
 <img src="media/example_stage_04g_checkin.jpg" alt="Logo" width="500">
 
+## 21. Authentication - record response
 <img src="media/example_stage_04h_checkin.jpg" alt="Logo" width="500">
 
+## 22. Authentication - record time and initials
 <img src="media/example_stage_04i_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04j_checkin.jpg" alt="Logo" width="500">

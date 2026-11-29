@@ -140,7 +140,7 @@ Net control will respond with the next location. Record on the time card.
 Transfer the task OK time to the beginning of the pack up time spot.
 <img src="media/example_stage_05i_task.jpg" alt="Logo" width="500">
 
-## 35. 
+## 35. Calculate the end of the pack up time
 <img src="media/example_stage_05j_task.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_05k_task.jpg" alt="Logo" width="500">

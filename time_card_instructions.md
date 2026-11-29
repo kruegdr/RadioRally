@@ -101,7 +101,9 @@ Net control will respond with the designated task. Record the task on the time c
 
 <img src="media/example_stage_04j_checkin.jpg" alt="Logo" width="500">
 
-## 24.
+## 24. Transfer the ok time
+Transfer the check-in OK time to the beginning time of the task.
+
 <img src="media/example_stage_05_task.jpg" alt="Logo" width="500">
 
 ## 25. 

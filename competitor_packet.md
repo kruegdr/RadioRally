@@ -56,7 +56,4 @@ You have four survey sheets. Be sure each team member fills out a survey when yo
 ## Extras
 Some events may require extra materials like maps, reference sheets, measurement tools, nomograms, or other bits required for the event as determined by the organizer.
 
-Double check that the first location number given to you matches your one of the locations in your task envelopes! 
-
-
 Radio Rally © 2026 by KI4RXJ Darrell Krueger is licensed under CC BY-NC-SA 4.0 

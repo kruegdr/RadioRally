@@ -33,8 +33,12 @@ The first operating location will be issued at the briefing.
 <img src="media/example_stage_02e_dope_card.jpg" alt="Logo" width="500">
 
 ## 7. Prep the dope sheet - first fold
+Fold the dope sheet along a vertical line just to the right of the time boxes.
 
 <img src="media/example_stage_02f_dope_card.jpg" alt="Logo" width="500">
+
+## 8. Prep the dope sheet - second fold
+Flip the dope sheet over and fold the long side in against the first fold.
 
 <img src="media/example_stage_02g_dope_card.jpg" alt="Logo" width="500">
 

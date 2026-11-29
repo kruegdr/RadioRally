@@ -79,7 +79,7 @@ Use the location table to look up the drive time between HQ and the first locati
 
 <img src="media/example_stage_04d_checkin.jpg" alt="Logo" width="500">
 
-## 18. 
+## 18. Choose check-in channel
 <img src="media/example_stage_04e_checkin.jpg" alt="Logo" width="500">
 
 ## 19. 

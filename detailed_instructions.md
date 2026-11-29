@@ -75,7 +75,7 @@ Upon completion of the task, teams are allotted a pack-up time. The pack-up time
 Pack up your station and clean up any trash or other materials. Be sure to leave the area better than you found it!
 
 ## Debriefing
-After the last stage is completed, teams will drive to the event headquarters. The organizer will design each team's schedule so all teams arrive at the headquarters for debriefing within approximately five to ten minutes of each other.
+After the last stage is completed, teams will drive to the event headquarters. The organizer will design each team's schedule so all teams arrive at the headquarters for debriefing within approximately fifteen minutes of each other.
 
 Upon arrival, turn your materials in to the organizer. The organizer will ask you to fill out a brief survey to help make the next event better. When all teams have arrived, the debriefing will start. Each team will have a designee share what they learned, what went well, and what could be improved. 
 

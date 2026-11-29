@@ -2,7 +2,7 @@
 
 # Time Card Instructions
 
-## 1. Retrieve your time card and your dope sheet from the competitor packet.
+## 1. Retrieve your dope sheet from the packet.
 
 <img src="media/example_stage_01.jpg" alt="Logo" width="500">
 

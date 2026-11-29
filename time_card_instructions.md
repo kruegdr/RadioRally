@@ -141,6 +141,9 @@ Transfer the task OK time to the beginning of the pack up time spot.
 <img src="media/example_stage_05i_task.jpg" alt="Logo" width="500">
 
 ## 35. Calculate the end of the pack up time
+The end of the pack up time is used to seed the beginning of the next stage.
 <img src="media/example_stage_05j_task.jpg" alt="Logo" width="500">
 
+## 36. Record your score according to the scoring table
+* need scoring link
 <img src="media/example_stage_05k_task.jpg" alt="Logo" width="500">

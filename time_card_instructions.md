@@ -58,10 +58,6 @@ Record the start time, HQ, and the first location as assigned by the organizer a
 <img src="media/example_stage_03c_timecard.jpg" alt="Logo" width="500">
 
 ## 12. Line up dope card - copy times
-Line up the dope card and copy the check in the bogey time, check in time window, and the pack up time.
-<img src="media/example_stage_03d_timecard.jpg" alt="Logo" width="500">
-
-## 13. dingle
 <img src="media/example_stage_03e_timecard.jpg" alt="Logo" width="500">
 
 ## 14. dingle

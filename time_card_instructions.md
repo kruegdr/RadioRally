@@ -119,7 +119,7 @@ Open the task envelope and make note of the time.
 ## 28. Copy the task duration to the time card
 <img src="media/example_stage_05c_task.jpg" alt="Logo" width="500">
 
-## 29. 
+## 29. Calculate the end of the task response window
 <img src="media/example_stage_05d_task.jpg" alt="Logo" width="500">
 
 ## 30.

@@ -122,7 +122,7 @@ Open the task envelope and make note of the time.
 ## 29. Calculate the end of the task response window
 <img src="media/example_stage_05d_task.jpg" alt="Logo" width="500">
 
-## 30.
+## 30. Record the task response channel
 <img src="media/example_stage_05e_task.jpg" alt="Logo" width="500">
 
 ## 31. 

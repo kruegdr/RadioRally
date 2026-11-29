@@ -8,7 +8,7 @@ Here's what to expect in a competitor's information packet.
 ## Script
 The script is a cheat sheet to use when communicating with net control. You do not have to recite this script perfectly to get your responses into net control. The script should be included within the cover of the packet.
 
-* Need script link
+[Radio Rally Script](Comm_Script.md)
 
 ## Time Card
 The organizer will provide blank time cards. Check to make sure you have enough to complete your event plus one for a practice session and an extra for the field. 

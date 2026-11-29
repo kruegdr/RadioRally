@@ -136,7 +136,8 @@ Net control will respond with the next location. Record on the time card.
 
 <img src="media/example_stage_05h_task.jpg" alt="Logo" width="500">
 
-## 34.
+## 34. Transfer OK time
+Transfer the task OK time to the beginning of the pack up time spot.
 <img src="media/example_stage_05i_task.jpg" alt="Logo" width="500">
 
 ## 35. 

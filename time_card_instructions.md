@@ -27,6 +27,9 @@ The pack up time will be confirmed at the briefing.
 
 <img src="media/example_stage_02d_dope_card.jpg" alt="Logo" width="500">
 
+## 6. Record the first operating location
+The first operating location will be given at the briefing.
+
 <img src="media/example_stage_02e_dope_card.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_02f_dope_card.jpg" alt="Logo" width="500">

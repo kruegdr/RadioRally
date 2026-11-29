@@ -131,7 +131,9 @@ Open the task envelope and make note of the time.
 ## 32. Task Response - record time and initials
 <img src="media/example_stage_05g_task.jpg" alt="Logo" width="500">
 
-## 33. 
+## 33. Record next location
+Net control will respond with the next location. Record on the time card. 
+
 <img src="media/example_stage_05h_task.jpg" alt="Logo" width="500">
 
 ## 34.

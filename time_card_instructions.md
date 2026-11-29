@@ -49,6 +49,9 @@ Store the dope sheet within the front cover.
 
 <img src="media/example_stage_02i_dope_card.jpg" alt="Logo" width="500">
 
+## 10. Fill out basic information
+Write down the team information and stage number.
+
 <img src="media/example_stage_03_timecard.jpg" alt="Logo" width="500">
 
 ## 10. Deez nuts

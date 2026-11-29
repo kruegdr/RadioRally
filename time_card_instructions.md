@@ -69,6 +69,7 @@ Use the location table to look up the drive time between HQ and the first locati
 
 <img src="media/example_stage_04a_checkin.jpg" alt="Logo" width="500">
 
+## 15. Calculate the arrival time
 <img src="media/example_stage_04b_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04c_checkin.jpg" alt="Logo" width="500">

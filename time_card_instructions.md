@@ -92,30 +92,45 @@ Use the location table to look up the drive time between HQ and the first locati
 <img src="media/example_stage_04h_checkin.jpg" alt="Logo" width="500">
 
 ## 22. Authentication - record time and initials
+Upon successful authentication, net control will respond with an OK time and the initials of the net control operator. The initials might be their name initials or the last two or three letters of their callsign.
+
 <img src="media/example_stage_04i_checkin.jpg" alt="Logo" width="500">
+
+## 23. 
 
 <img src="media/example_stage_04j_checkin.jpg" alt="Logo" width="500">
 
+## 24.
 <img src="media/example_stage_05_task.jpg" alt="Logo" width="500">
 
+## 25. 
 <img src="media/example_stage_05a_task.jpg" alt="Logo" width="500">
 
+## 26. 
 <img src="media/example_stage_05b_task.jpg" alt="Logo" width="500">
 
+## 28. 
 <img src="media/example_stage_05c_task.jpg" alt="Logo" width="500">
 
+## 29. 
 <img src="media/example_stage_05d_task.jpg" alt="Logo" width="500">
 
+## 30.
 <img src="media/example_stage_05e_task.jpg" alt="Logo" width="500">
 
+## 31. 
 <img src="media/example_stage_05f_task.jpg" alt="Logo" width="500">
 
+## 32. 
 <img src="media/example_stage_05g_task.jpg" alt="Logo" width="500">
 
+## 33. 
 <img src="media/example_stage_05h_task.jpg" alt="Logo" width="500">
 
+## 34.
 <img src="media/example_stage_05i_task.jpg" alt="Logo" width="500">
 
+## 35. 
 <img src="media/example_stage_05j_task.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_05k_task.jpg" alt="Logo" width="500">

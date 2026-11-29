@@ -60,7 +60,7 @@ Record the start time, HQ, and the first location as assigned by the organizer a
 ## 12. Line up dope card - copy times
 <img src="media/example_stage_03e_timecard.jpg" alt="Logo" width="500">
 
-## 14. dingle
+## 13. Get 
 <img src="media/example_stage_04_checkin.jpg" alt="Logo" width="500">
 
 <img src="media/example_stage_04a_checkin.jpg" alt="Logo" width="500">

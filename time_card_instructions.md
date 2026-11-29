@@ -49,7 +49,7 @@ Store the dope sheet within the front cover.
 
 <img src="media/example_stage_02i_dope_card.jpg" alt="Logo" width="500">
 
-## 10. Copy the start time
+## 10. Get time card - record start time
 The organizer will announce the official start time approximately 15 minutes ahead of the event start.
 
 <img src="media/example_stage_03b_timecard.jpg" alt="Logo" width="500">

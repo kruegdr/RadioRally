@@ -145,5 +145,5 @@ The end of the pack up time is used to seed the beginning of the next stage.
 <img src="media/example_stage_05j_task.jpg" alt="Logo" width="500">
 
 ## 36. Record your score according to the scoring table
-* need scoring link
+See [scoring details](event_organizer.md) for more information.
 <img src="media/example_stage_05k_task.jpg" alt="Logo" width="500">

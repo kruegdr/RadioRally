@@ -55,26 +55,26 @@ Form your team, register with the organizer, and begin studying the operating ar
 <img src="/media/area_of_operations.png" alt="Logo" width="500">
 
 ## Briefing
-At the team briefing, the event organizer reviews the structure and rules of the event with the teams. Teams are provided a packet of operating information containing necessary information to successfully complete the event. Approximately 10-15 minutes before the official start time, each team is provided their unique list of operating locations.
+With all teams gathered at the HQ, the event organizer briefs the teams on the structure and rules of the event. Teams are provided a packet of operating information containing necessary information to successfully complete the event. Approximately 10-15 minutes before the official start time, each team is provided their unique list of operating locations.
 
 ## Transit
-Once the operating locations are released, each team uses the packet of operating instructions to plan a route to their first location and calculate their scheduled arrival time and their check-in window with net control.
+Once the teams have their packet and are assigned operating locations by the event organizer, each team plans a route to their first location and calculates their scheduled arrival time and check-in window for the first stage. Teams are released from HQ by net control at the official start time, and drive to their first location.
 
 ## Set-up
-Upon arrival at the operating location, Teams set up their station and survey the area before their check-in window.
+Upon arrival at the operating location, teams briefly survey their location and set up their station before their check-in window.
 
 ## Check-in
-In their time window, teams contact net control on one of the official event radio channels and operating modes. Net control will authenticate the team, respond with their official check-in time, and indicate which task must be performed by the team.
+Within their time window, teams contact net control on one of the official event radio channels and operating modes. Net control will acknowledge the team, authenticate, respond with the team's official check-in time. Net control will then indicate which task must be performed by the team. Tasks are contained within sealed envelopes in the packet provided at the event briefing.
 
 ## Task
-During check-in, net control indicates which task a team should perform at their location. Teams open the appropriate sealed envelope from their packet to reveal a simple scavenger-hunt-like task. Also given is an allotted time window to complete the task. Teams execute the task and respond to net control within their window. Late responses earn less points than on-time responses. Upon communicating their task, net control will give an official time and the team's next operating location.
+Within the assigned task envelope is a card or small strip of paper containing a simple, scavenger-hunt-like task. Also given is an allotted time window to complete the task. Teams execute the task and respond to net control within their calculated window. Late responses earn less points than on-time responses. Early responses earn less points than late responses. Upon communicating their task, net control will give an official time and the team's next operating location.
 
 <img src="media/instructions_12.png" alt="Logo" width="500">
 
 <img src="media/new_franklin.png" alt="Logo" width="300">
 
 ## Take-down
-After the task response is communicated to net control, teams are allotted time for takedown of their station. This allotted time is used to determine the departure time to seed the begin time of the transit to the next location. This process repeats for each stage until the last stage, when teams return to the event headquarters.
+After the task response is communicated to net control, teams are allotted a standard, event-specific time for takedown of their station. This allotted time is used to calculate the stage end time. The stage end time is now the begin time of the next stage. Repeat the process by looking up the new location, transit time and setup time and calculate the next stage check in window. This process repeats for each stage until the last stage, when teams return to the event headquarters.
 
 ## Debriefing
-After the last stage, teams transit to the event headquarters to turn in their packets and debrief with net control and other teams. Teams socialize while surveys are filled out and scores are tallied. At the end of the debriefing the organizer can recognize and reward the highest scoring team.
+After completing the last stage, teams transit to the event headquarters to turn in their packets and debrief with net control and other teams. Teams socialize while surveys are filled out and scores are tallied. At the end of the debriefing the organizer can recognize and reward the highest scoring team.
